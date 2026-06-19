@@ -1,0 +1,6 @@
+# Nix build artifacts
+result
+result-*
+
+# Local Claude Code overrides
+.claude/settings.local.json
